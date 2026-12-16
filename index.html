@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>함께 잇는 배움, 이어지는 성장 — 특수 유초이음 더배움공동체</title>
+<meta name="claude:search" content="특수 유초이음 수업나눔 사례 발표 슬라이드. 파스텔 손그림 느낌의 21장 발표 화면을 탭이나 방향키로 넘기며, 장이 바뀔 때와 카드가 나올 때 애니메이션이 있다. P를 누르면 대본과 다음 화면, 타이머가 보이는 발표자 화면이 열린다.">
+<meta name="description" content="특수 유초이음 더배움공동체 수업나눔 사례 발표 자료">
+<style>@font-face{font-family:'GangwonEduModuLight';src:url('assets/8e24430d38a2.woff2') format('woff2');font-display:block;}
+@font-face{font-family:'GangwonEduModuBold';src:url('assets/a370f6d155f3.woff2') format('woff2');font-display:block;}
+</style>
+<style>*{margin:0}
+body{font:32px/1.2 sans-serif}
+h1{font-size:96px;font-weight:600}h2{font-size:64px;font-weight:600}h3{font-size:44px;font-weight:600}
+p,li,h1,h2,h3,td,th{overflow-wrap:break-word;word-break:keep-all;text-wrap:pretty}</style>
+<style>:root{--ink:#4B3628;--body:#65503F;--muted:#7A6452;--blue:#2F72B3;--blue2:#3A82C7;--green:#3E9550;--cream:#FFF8EA;--paper:#FFFDF7;--y:#FFEDB0;--b:#DCEBF8;--p:#FBE0E5;--m:#D8F0E1;--sun:#F5C842;--line:#E9D9BE;}
+section{padding:128px;background:#FFF8EA;color:#65503F;font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:30px;line-height:1.5;display:flex;flex-direction:column;box-sizing:border-box;}
+h1,h2,h3{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-weight:400;color:#4B3628;margin:0;line-height:1.2;}
+p{margin:0;}
+
+/* 머리 */
+.head{display:flex;flex-direction:column;gap:6px;margin-bottom:36px;}
+.eb{display:flex;align-items:center;gap:14px;}
+.dot{width:22px;height:22px;background:#F5C842;}
+.eyebrow{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:26px;color:#2F72B3;line-height:1.3;}
+.ttl{font-size:64px;}
+.lead{font-size:30px;color:#65503F;margin-top:8px;}
+
+/* 카드 */
+.card{border-radius:40px;padding:40px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box;}
+.cy{background:#FFEDB0;}
+.cb{background:#DCEBF8;}
+.cp{background:#FBE0E5;}
+.cm{background:#D8F0E1;}
+.cw{background:#FFFDF7;border:3px solid #E9D9BE;}
+.card h3{font-size:40px;}
+.card .t{font-size:28px;color:#65503F;line-height:1.5;}
+.pill{align-self:flex-start;font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:26px;color:#4B3628;background:#FFFDF7;padding:6px 22px;border-radius:40px;line-height:1.3;}
+.ic{width:60px;height:60px;color:#4B3628;}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;}
+.row4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:28px;}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+.note{font-size:30px;color:#4B3628;background:#FFFDF7;border:3px solid #E9D9BE;border-radius:32px;padding:22px 36px;}
+
+/* 움직임 */
+@keyframes rise{from{opacity:0;transform:translateY(36px);}}
+@keyframes pop{from{opacity:0;transform:scale(0.9);}}
+@keyframes fadein{from{opacity:0;}}
+.rise{animation:rise 700ms cubic-bezier(0.2,0.7,0.2,1) both;animation-delay:calc(var(--i,0) * 130ms);}
+.pop{animation:pop 600ms cubic-bezier(0.2,0.7,0.3,1) both;animation-delay:calc(var(--i,0) * 130ms);}
+.fadein{animation:fadein 900ms ease both;animation-delay:calc(var(--i,0) * 130ms);}
+.fragment{opacity:0;transform:translateY(30px);transition:opacity 500ms ease, transform 500ms ease;}
+.fragment.visible{opacity:1;transform:none;}
+
+/* 표지 · 마무리 */
+.cover{justify-content:center;}
+.cover-art{position:absolute;left:1406px;top:0;width:514px;height:1080px;object-fit:cover;}
+.cover-txt{display:flex;flex-direction:column;gap:14px;width:1180px;}
+.ct{font-size:124px;line-height:1.15;}
+.ct1{color:#3A82C7;}
+.ct2{color:#3E9550;}
+.cover-sub{font-size:34px;color:#65503F;margin-top:24px;}
+.cover-foot{display:flex;flex-direction:column;gap:6px;margin-top:44px;padding-top:28px;border-top:3px dashed #E9D9BE;}
+.org{font-size:28px;color:#7A6452;}
+.who{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:34px;color:#4B3628;}
+.thanks{font-size:150px;color:#4B3628;line-height:1.15;}
+.ct-small{font-size:56px;color:#3A82C7;}
+
+/* 간지 */
+.divider{background:#E4F2FB;justify-content:center;}
+.bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;}
+.dv{display:flex;flex-direction:column;gap:22px;width:1150px;}
+.dv-num{align-self:flex-start;font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:30px;color:#FFFDF7;background:#2F72B3;padding:8px 30px;border-radius:40px;line-height:1.3;}
+.dv-t{font-size:120px;color:#4B3628;}
+.dv-s{font-size:36px;color:#4B3628;}
+
+/* 목차 */
+.ag-n{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:64px;color:#2F72B3;line-height:1;}
+.ag .t{font-size:26px;}
+.kids-strip{width:600px;height:237px;object-fit:cover;border-radius:40px;align-self:center;margin-top:36px;}
+
+/* 고민 */
+.wc .t{font-size:30px;}
+
+/* 문장 슬라이드 */
+.stmt{background:#FFEDB0;padding-top:150px;}
+.st-kids{position:absolute;left:1032px;top:652px;width:760px;height:300px;object-fit:cover;border-radius:40px;}
+.st-t{font-size:88px;margin-top:20px;}
+.st-s{font-size:34px;color:#4B3628;margin-top:36px;width:1300px;}
+
+/* 숫자 카드 */
+.num{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:96px;line-height:1.1;color:#4B3628;}
+
+/* 운영 과정 */
+.steps{display:flex;align-items:flex-start;justify-content:space-between;margin-top:24px;}
+.step{width:228px;display:flex;flex-direction:column;align-items:center;gap:16px;}
+.sc{width:120px;height:120px;border-radius:60px;display:flex;align-items:center;justify-content:center;}
+.sn{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:56px;color:#4B3628;line-height:1;}
+.sl{font-size:36px;text-align:center;}
+.sd{font-size:24px;color:#65503F;text-align:center;line-height:1.45;}
+.sa-wrap{width:32px;padding-top:51px;}
+.sa{width:32px;height:18px;background:#DDBF8E;}
+
+/* 팀 구성 */
+.tm{gap:22px;padding:52px 44px;}
+.tm-top{display:flex;align-items:center;justify-content:space-between;}
+.tm-k{font-size:24px;color:#7A6452;}
+.tm-pair{display:flex;align-items:center;gap:12px;}
+.tm-pair h3{font-size:34px;white-space:nowrap;}
+.tm-ic{width:44px;height:44px;color:#2F72B3;}
+
+/* 사례 */
+.two{display:flex;gap:40px;}
+.colL{width:900px;display:flex;flex-direction:column;}
+.colR{width:724px;display:flex;flex-direction:column;gap:20px;}
+.ir{display:flex;gap:28px;align-items:flex-start;padding:24px 0;border-bottom:3px dashed #E9D9BE;}
+.lab{width:110px;flex-shrink:0;text-align:center;font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:28px;color:#4B3628;background:#DCEBF8;padding:6px 0;border-radius:40px;line-height:1.3;}
+.iv{font-size:30px;color:#4B3628;}
+.chips{display:flex;gap:16px;}
+.chip{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:34px;color:#4B3628;background:#FFFDF7;padding:8px 30px;border-radius:40px;line-height:1.3;}
+.fl{display:flex;align-items:center;gap:22px;margin-bottom:16px;}
+.fn{width:56px;height:56px;border-radius:28px;background:#FFEDB0;text-align:center;font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:30px;line-height:56px;color:#4B3628;flex-shrink:0;}
+.ft{font-size:30px;color:#4B3628;}
+.lv{padding:26px 36px;gap:8px;}
+.lv h3{font-size:36px;}
+.ph{border-radius:32px;background:#F4EAD8;border:3px dashed #D9C3A0;display:flex;align-items:center;justify-content:center;box-sizing:border-box;}
+.ph-t{font-size:24px;color:#7A6452;text-align:center;}
+.rf{padding:26px 36px;gap:8px;}
+.rf h3{font-size:34px;}
+.mini{display:flex;gap:16px;margin-top:24px;}
+.mini .card{flex:1;padding:24px 28px;gap:6px;}
+.mini .t{font-size:26px;}
+
+/* 일반화 자료 */
+.pams{position:relative;width:760px;height:660px;flex-shrink:0;}
+.pam1{position:absolute;left:0;top:210px;width:640px;height:454px;object-fit:cover;border-radius:16px;box-shadow:0 18px 40px rgba(110,80,40,0.22);transform:rotate(-2deg);}
+.pam2{position:absolute;left:110px;top:0;width:640px;height:454px;object-fit:cover;border-radius:16px;box-shadow:0 18px 40px rgba(110,80,40,0.18);transform:rotate(2deg);}
+.ck{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px;}
+.ck-c{width:56px;height:56px;border-radius:28px;background:#D8F0E1;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.ck-i{width:32px;height:32px;color:#3E9550;}
+.ck-b{display:flex;flex-direction:column;gap:4px;}
+.ck-b h3{font-size:34px;}
+.ck-b .t{font-size:26px;color:#65503F;}
+
+/* 앞으로 */
+.fut{display:flex;align-items:stretch;justify-content:space-between;}
+.fut .card{width:480px;}
+.fut-ar{width:48px;display:flex;align-items:center;justify-content:center;}
+.fut-a{width:40px;height:22px;background:#DDBF8E;}
+.big-line{font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:44px;color:#2F72B3;margin-top:48px;text-align:center;}
+
+/* 추가 움직임 */
+@keyframes blurin{from{opacity:0;filter:blur(14px);transform:translateY(18px);}}
+@keyframes grow{from{opacity:0;transform:scaleX(0);}}
+@keyframes zoomout{from{transform:scale(1.08);}}
+@keyframes bob{0%{transform:translateY(0);}50%{transform:translateY(-12px);}100%{transform:translateY(0);}}
+.blurin{animation:blurin 900ms cubic-bezier(0.2,0.7,0.2,1) both;animation-delay:calc(var(--i,0) * 130ms);}
+.uline{width:120px;height:10px;border-radius:5px;background:#F5C842;margin-top:10px;animation:grow 700ms cubic-bezier(0.2,0.7,0.2,1) 350ms both;}
+.bgzoom{animation:zoomout 1800ms ease-out both;}
+.bob{animation:fadein 900ms ease both, bob 2400ms ease-in-out 900ms 3;}
+@property --n { syntax: '<integer>'; inherits: false; initial-value: 0 }
+@keyframes count { from { --n: 0 } }
+.n { animation: count 1.2s ease-out both }
+.share-col{display:flex;flex-direction:column;gap:18px;}
+.share-it{display:flex;align-items:center;gap:20px;}
+.share-it .t{font-size:30px;color:#4B3628;}
+
+/* 그림 조각 */
+@keyframes walkin{from{opacity:0;transform:translateX(-90px);}}
+@keyframes hopin{0%{opacity:0;transform:translateY(60px) scale(0.85);}70%{opacity:1;transform:translateY(-12px) scale(1.03);}100%{opacity:1;transform:translateY(0) scale(1);}}
+@keyframes popin{from{opacity:0;transform:scale(0.4) rotate(-10deg);}}
+@keyframes drift{0%{transform:translateX(0);}100%{transform:translateX(70px);}}
+@keyframes wobble{0%{transform:rotate(-6deg);}100%{transform:rotate(6deg);}}
+.pin{position:absolute;object-fit:contain;}
+.walk{animation:walkin 800ms cubic-bezier(0.2,0.7,0.2,1) both, bob 2400ms ease-in-out 1800ms 3;animation-delay:calc(var(--i,0) * 220ms + 500ms), calc(var(--i,0) * 220ms + 1600ms);}
+.hop{animation:hopin 800ms cubic-bezier(0.2,0.7,0.2,1) both;animation-delay:calc(var(--i,0) * 160ms + 300ms);}
+.popi{animation:popin 600ms cubic-bezier(0.2,0.7,0.3,1) both;animation-delay:calc(var(--i,0) * 130ms + 400ms);}
+.drift{animation:fadein 900ms ease both, drift 7000ms ease-in-out 900ms 4 alternate;}
+.wob{animation:popin 700ms cubic-bezier(0.2,0.7,0.3,1) 300ms both, wobble 1800ms ease-in-out 1000ms 6 alternate;}
+.cimg{height:130px;width:180px;object-fit:contain;align-self:flex-start;}
+.icimg{height:84px;width:110px;object-fit:contain;align-self:flex-start;}
+.kidrow{display:flex;justify-content:center;align-items:flex-end;gap:36px;margin-top:36px;}
+.kidrow img{height:190px;width:150px;object-fit:contain;}
+.ct1{color:#2D6FB0;}
+.ct2{color:#2F8A43;}
+.cover .org{color:#5E4A3C;}
+
+/* 그림 정리: 카드 아이콘은 모두 같은 크기, 카드 왼쪽 위 */
+.ico{width:120px;height:100px;object-fit:contain;align-self:flex-start;animation:popin 600ms cubic-bezier(0.2,0.7,0.3,1) both;animation-delay:calc(var(--i,0) * 130ms + 300ms);}
+.dv-kid{position:absolute;left:1440px;top:600px;width:300px;height:340px;object-fit:contain;animation:hopin 800ms cubic-bezier(0.2,0.7,0.2,1) 500ms both;}
+
+/* 톤 낮추기: 더 옅은 바탕과 카드 */
+section{background:#FFFBF4;}
+.cy{background:#FFF7DE;}
+.cb{background:#EEF5FC;}
+.cp{background:#FDF1F3;}
+.cm{background:#ECF7F0;}
+.cw{background:#FFFFFF;border:2px solid #F0E6D4;}
+.card .pill{border:2px solid #EFE3CC;}
+.stmt{background:#FFFBF4;}
+.divider{background:#EEF6FC;}
+.veil{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#FFFFFF;opacity:0.4;}
+.fadeL{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(90deg, rgba(255,251,244,0.85) 0%, rgba(255,251,244,0.55) 38%, rgba(255,251,244,0) 62%);}
+.badge{width:116px;height:116px;border-radius:58px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;align-self:flex-start;box-shadow:0 6px 18px rgba(120,90,50,0.10);animation:popin 600ms cubic-bezier(0.2,0.7,0.3,1) both;animation-delay:calc(var(--i,0) * 130ms + 300ms);}
+.badge .ico{width:86px;height:86px;animation:none;}
+.scene{position:absolute;left:1000px;top:250px;width:792px;height:562px;object-fit:cover;border-radius:48px;box-shadow:0 16px 40px rgba(120,90,50,0.14);animation:fadein 1000ms ease 200ms both;}
+
+/* 글꼴: 큰 제목 새음체, 소제목·라벨 모두체 Bold, 본문 모두체 Light */
+section{font-family:'GangwonEduModuLight',Arial,sans-serif;}
+.card h3,.sl,.ck-b h3,.tm-pair h3,.eyebrow,.pill,.lab,.chip,.dv-num{font-family:'GangwonEduModuBold',Arial,sans-serif;}
+
+/* 간지: 표지와 같은 그림 */
+.divider{background:#EEF6FC;}
+.dv{width:820px;gap:20px;}
+.dv-t{font-size:96px;line-height:1.15;}
+.dv-s{font-size:34px;color:#4B3628;}
+
+/* 간지 v3: 하늘 배경 + 큰 번호 + 진행 표시 */
+.dv-row{display:flex;align-items:center;gap:56px;}
+.dv-big{font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:260px;line-height:1;color:#2F72B3;width:330px;flex-shrink:0;}
+.dv-bar{width:6px;height:260px;border-radius:3px;background:#F5C842;flex-shrink:0;}
+.dv-col{display:flex;flex-direction:column;gap:18px;width:1100px;}
+.dv-col .dv-t{font-size:100px;}
+.dv-prog{position:absolute;left:128px;top:840px;width:1664px;display:flex;gap:16px;}
+.dv-step{font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:26px;color:#4B3628;background:#FFFFFF;padding:10px 26px;border-radius:40px;line-height:1.3;opacity:0.75;}
+.dv-step.on{background:#2F72B3;color:#FFFDF7;opacity:1;}
+
+/* 팀별 사례 */
+.case{display:flex;align-items:flex-start;}
+.case-col{width:732px;display:flex;flex-direction:column;gap:20px;}
+.case-ph{width:732px;height:290px;object-fit:cover;border-radius:32px;box-shadow:0 10px 28px rgba(120,90,50,0.12);}
+.case-ph-empty{width:732px;height:290px;border-radius:32px;background:#F4EEE2;border:2px dashed #DCCBAA;display:flex;align-items:center;justify-content:center;box-sizing:border-box;}
+.case-card{padding:28px 36px;gap:10px;}
+.case-card h3{font-size:36px;}
+.case-card .t{font-size:26px;line-height:1.5;}
+.case-k{color:#2F72B3;}
+.case-mid{width:200px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;}
+.case-lab{font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:24px;color:#4B3628;background:#FFFFFF;border:2px solid #EFE3CC;padding:6px 16px;border-radius:40px;text-align:center;line-height:1.3;}
+.case-ar{width:96px;height:40px;background:#F5C842;}
+.case-arl{width:96px;height:40px;background:#9CC3E8;}
+/* community: 운영의 방향 강조 */
+.dir{background:#FFFFFF;border:3px solid #F3D57A;border-radius:44px;padding:44px 56px;display:flex;flex-direction:column;gap:26px;box-shadow:0 10px 0 #FCEFC4;}
+.dir-lab{align-self:flex-start;background:#F6C744;color:#4B3628;border-radius:999px;padding:8px 26px;font-size:28px;font-family:'GangwonEduModuBold',Arial,sans-serif;}
+.dir-big{font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:50px;line-height:1.45;color:#4B3628;margin:0;}
+.dir-big .hl{background:linear-gradient(transparent 58%,#FCE38A 58%,#FCE38A 92%,transparent 92%);background-size:100% 100%;background-repeat:no-repeat;animation:hlgrow .9s ease-out both;animation-delay:calc(var(--d,0) * .35s + .8s);}
+@keyframes hlgrow{from{background-size:0% 100%;}}
+.dir-flow{display:flex;align-items:center;gap:22px;}
+.dir-step{flex:1;border-radius:28px;padding:20px 26px;display:flex;align-items:center;gap:16px;font-size:30px;color:#4B3628;font-family:'GangwonEduModuBold',Arial,sans-serif;}
+.dir-step b{flex:none;width:52px;height:52px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:28px;color:#2F6DB5;}
+.dir-ar{font-size:56px;line-height:1;color:#E3B43A;flex:none;font-family:Arial,sans-serif;font-weight:700;}
+.stat3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;margin-top:32px;}
+.stat{border-radius:32px;padding:22px 32px;display:flex;align-items:center;gap:24px;}
+.stat .num{font-size:64px;}
+.stat .t{font-size:26px;line-height:1.4;}
+/* 본문을 제목 아래 남는 공간의 가운데로 */
+section > .head + *{margin-top:auto !important;}
+section > .head ~ :nth-last-child(2){margin-bottom:auto !important;}
+/* 동그라미 안 아이콘을 가운데로 (위로 붙던 문제) */
+.badge .ico{align-self:center !important;}
+/* 목차 카드: 부제를 카드 아래쪽에 맞춤 */
+.ag .t{margin-top:auto;}
+/* 팀 이름 강조: 이름 > 주제 > 학교 */
+.tname{font-size:72px;line-height:1.2;}
+.tmark{background:linear-gradient(transparent 62%,#FCE38A 62%,#FCE38A 94%,transparent 94%);padding:0 6px;}
+.tsub{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:6px;}
+.tsub-topic{font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:36px;color:#4B3628;}
+.tsub-sch{font-size:24px;color:#7A6452;background:#FFFFFF;border:2px solid #EFE3CC;border-radius:40px;padding:4px 18px;}
+.tm-name{font-size:46px !important;line-height:1.2;color:#4B3628;}
+.tm-name::after{content:'';display:block;width:64px;height:8px;border-radius:4px;background:#F5C842;margin-top:10px;}
+.tm-topic{font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:28px;color:#4B3628;}
+.tm .tm-pair h3{font-size:24px;color:#7A6452;}
+.tm .tm-pair img{width:52px !important;height:18px !important;}
+.tm{gap:12px;padding:34px 44px !important;}
+/* v2: 밑줄 없이, 팀 이름 + 학교 한 줄, 주제 크게 */
+.tline{display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
+.tname{font-size:58px !important;color:#4B3628;line-height:1.25;}
+.tsub-topic{font-size:44px !important;line-height:1.2;margin-top:4px;}
+.tline .tsub-sch{font-size:24px;}
+.tm-name::after{display:none !important;}
+/* 나눔 흐름 줄 (reflect) */
+.shareflow{display:flex;align-items:center;gap:16px;background:#FFFFFF;border:2px solid #EFE3CC;border-radius:999px;padding:16px 28px;align-self:flex-start;}
+.sf-lab{font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:28px;color:#2F72B3;}
+.chip2{font-size:28px;color:#4B3628;background:#FFF6DA;border-radius:999px;padding:6px 20px;}
+.sf-ar{font-size:34px;color:#E3B43A;font-family:Arial,sans-serif;font-weight:700;}
+#reflect > .head + *{margin-top:0 !important;}
+/* 나눔 흐름 v2: 아래 카드와 같은 3칸 */
+.sflow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;}
+.sf-step{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;background:#FFFFFF;border:2px solid #EFE3CC;border-radius:999px;padding:14px 20px;font-family:'GangwonEduModuBold',Arial,sans-serif;font-size:28px;color:#4B3628;}
+.sf-step b{flex:none;width:40px;height:40px;border-radius:50%;background:#FFF0C2;display:flex;align-items:center;justify-content:center;font-size:24px;color:#4B3628;}
+.sf-step:not(:last-child)::after{content:'';position:absolute;right:-26px;top:50%;width:20px;height:20px;margin-top:-10px;background:#E3B43A;clip-path:polygon(0 15%,100% 50%,0 85%);}
+
+/* 왼쪽에서 하나씩 들어오기 */
+.slidein{animation:slidein 650ms cubic-bezier(0.2,0.7,0.2,1) both;animation-delay:calc(var(--i,0) * 380ms + 500ms);}
+@keyframes slidein{from{opacity:0;transform:translateX(-70px);}}
+.sn{padding-top:6px;}
+</style>
+<style>html,body{height:100%;background:#2b2520;overflow:hidden}
+#stage{position:fixed;transform:scale(.1);left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage>section{position:absolute;inset:0;width:1920px!important;height:1080px!important;overflow:hidden!important;box-sizing:border-box!important;isolation:isolate;display:none!important}
+#stage>section.on{display:flex!important}
+section.on.enter{animation:slideIn .4s ease both}
+@keyframes slideIn{from{opacity:0}}
+aside{display:none!important}
+x-shape,x-icon{display:block}
+x-shape[kind=ellipse]{border-radius:50%}
+x-shape[kind=rounded]{border-radius:16px}
+x-shape[kind=arrow-right]{clip-path:polygon(0 30%,62% 30%,62% 0,100% 50%,62% 100%,62% 70%,0 70%)}
+x-shape[kind=arrow-left]{clip-path:polygon(100% 30%,38% 30%,38% 0,0 50%,38% 100%,38% 70%,100% 70%)}
+x-icon svg{width:100%;height:100%;display:block}
+/* 더 부드러운 단계 등장 + 지금 나온 카드 살짝 강조 */
+#hud{position:fixed;right:14px;bottom:10px;color:#fff8;font:14px sans-serif;z-index:10;transition:opacity .4s}
+#help{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:#000a;color:#fff;font:15px/1.5 sans-serif;padding:8px 16px;border-radius:10px;z-index:10;transition:opacity 1s;pointer-events:none}
+/* 발표자 화면 */
+body.presenter{background:#1f1a16;color:#f3e9dc;font-family:'GangwonEduModuLight',sans-serif}
+body.presenter #stage,body.presenter #hud,body.presenter #help{display:none}
+#pv{position:fixed;inset:0;display:flex;flex-direction:column}
+#pv[hidden]{display:none}
+#pvbar{display:flex;align-items:center;gap:24px;padding:12px 20px;background:#2a231d;border-bottom:1px solid #3d332a}
+.pv-clock b{font:700 44px/1 'GangwonEduModuBold',sans-serif;font-variant-numeric:tabular-nums;color:#f5c842;margin-right:12px}
+.pv-clock span,.pv-where span{font-size:15px;color:#b3a38e}
+.pv-where b{font:28px 'GangwonEduModuBold',sans-serif;margin-right:10px}
+.pv-btns{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+#pv button{font:16px 'GangwonEduModuBold',sans-serif;background:#3d332a;color:#f3e9dc;border:0;border-radius:10px;padding:10px 14px;cursor:pointer}
+#pv button:hover{background:#51443a}
+#pvnext{background:#f5c842!important;color:#3b2c20!important}
+#pvbody{flex:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;padding:16px 20px;min-height:0}
+#pvleft{display:flex;flex-direction:column;gap:8px;min-height:0}
+#pvright{display:flex;flex-direction:column;min-height:0}
+.pvlab{font:15px 'GangwonEduModuBold',sans-serif;color:#b3a38e}.pvlab span{font-family:'GangwonEduModuLight';margin-left:8px;color:#8a7a66}
+.pvbox{position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000;box-shadow:0 0 0 2px #f5c842}
+.pvbox.small{width:62%;box-shadow:0 0 0 1px #51443a;opacity:.9}
+.pvbox>.pvscale{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.pvbox section{position:absolute;inset:0;width:1920px!important;height:1080px!important;overflow:hidden!important;box-sizing:border-box!important;display:flex!important}
+.pvbox .fragment:not(.visible){opacity:.18!important;transform:none!important;filter:none!important}
+#pvscript{flex:1;overflow:auto;background:#2a231d;border-radius:12px;padding:20px 24px;font-size:var(--pfs,30px);line-height:1.65;word-break:keep-all}
+#pvscript p{margin:0 0 14px;color:#8a7a66;transition:color .3s}
+#pvscript p.now{color:#fff;background:linear-gradient(90deg,rgba(245,200,66,.18),transparent);border-left:6px solid #f5c842;padding-left:14px;margin-left:-20px}
+#pvscript p.done{color:#6e6253}
+#pvscript .ck{display:inline-block;font:15px 'GangwonEduModuBold',sans-serif;background:#f5c842;color:#3b2c20;border-radius:99px;padding:2px 10px;margin-right:8px;vertical-align:middle}
+
+html,body{touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+#nav{position:fixed;right:12px;bottom:12px;display:flex;gap:8px;z-index:11;opacity:.35;transition:opacity .3s}
+#nav:hover{opacity:1}
+#nav button{width:52px;height:52px;border-radius:50%;border:0;background:#3b2c20cc;color:#fff;font-size:22px;cursor:pointer}
+body.presenter #nav{display:none}
+#hud{right:140px}
+
+#pvsync{margin-left:10px;font-size:14px;color:#8a7a66}#pvsync.ok{color:#9fd6a8}
+#rmb,#pick[hidden]{display:none}
+#pick{position:fixed;inset:0;z-index:50;background:#fbf6ee;display:grid;place-items:center;font-family:'GangwonEduModuLight',sans-serif;cursor:default}
+#pick .pk{display:flex;flex-direction:column;gap:12px;width:min(86vw,380px);text-align:center;color:#3b2c20}
+#pick b{font:24px 'GangwonEduModuBold',sans-serif;margin-bottom:8px}
+#pick button{font:20px 'GangwonEduModuBold',sans-serif;border:0;border-radius:16px;padding:18px;background:#f5c842;color:#3b2c20}
+#pick button.sub{background:#ece3d6;font-size:17px;padding:14px;margin-top:14px}
+#pick small{font-size:14px;color:#8a7a66}
+body.remote #pvbar{flex-wrap:wrap;gap:6px 12px;padding:8px 12px}
+body.remote .pv-clock b{font-size:30px}body.remote .pv-where b{font-size:20px}
+body.remote .pv-btns{width:100%;margin:0}
+body.remote #pvprev,body.remote #pvnext,body.remote #pvopen,body.remote #pvstate{display:none}
+body.remote #pv button{padding:8px 12px;font-size:15px}
+body.remote #pvbody{display:flex;flex-direction:column;gap:8px;padding:8px 10px 0}
+body.remote #pvleft{flex:none;flex-direction:row;align-items:flex-start}
+body.remote #pvleft .pvlab,body.remote #pvnxt{display:none}
+body.remote #pvcur{width:38%}
+body.remote #pvright{flex:1}body.remote #pvright .pvlab{display:none}
+body.remote #pvscript{padding:14px 16px 120px;font-size:var(--pfs,24px)}
+body.remote #pvscript p.now{margin-left:-16px;padding-left:10px}
+body.remote #rmb{display:grid;grid-template-columns:1fr 2fr;gap:10px;position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#1f1a16ee;z-index:20}
+#rmb button{font:22px 'GangwonEduModuBold',sans-serif;border:0;border-radius:16px;padding:22px 0;background:#3d332a;color:#f3e9dc}
+#rmb #rmnext{background:#f5c842;color:#3b2c20}
+
+body.viewonly,body.viewonly *{cursor:default}body.viewonly #nav{display:none}
+</style>
+</head><body>
+<div id="stage"><section id="cover" class="cover" style="justify-content:flex-start; padding-top:110px;" data-transition="fade">
+<img class="bg bgzoom" src="assets/0ef1fc963664.webp" alt="유치원과 초등학교 사이 무지개 다리를 아이들이 함께 건너는 그림">
+<div class="fadeL"></div>
+<div class="cover-txt" style="width:820px;">
+<p class="pill pop" style="--i:0; background:#FFEDB0;">특수 유초이음교육 · 수업 나눔 사례 발표</p>
+<h1 class="ct ct1 blurin" style="--i:1; font-size:100px;">함께 잇는 배움,</h1>
+<h1 class="ct ct2 blurin" style="--i:2; font-size:100px;">이어지는 성장</h1>
+<p class="cover-sub rise" style="--i:3; font-size:30px; margin-top:16px; color:#4B3628;">유치원과 초등학교 특수교사가 함께 계획하고,<br>함께 실천하며, 함께 성장한 이야기</p>
+<div class="cover-foot rise" style="--i:4; margin-top:32px; border-top:3px dashed #B9D3E6;">
+<p class="org">2026학년도 강릉더나은교육지구 · 특수 유초이음 더배움공동체</p>
+<p style="flex:0 0 auto; font-family:GangwonEduModuBold, 'Trebuchet MS', sans-serif; font-size:34px; line-height:1.5; margin:0" class="who">발표 &nbsp;김정은 (강릉오성학교)<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 김하늘 (하슬라유치원)</p>
+</div>
+</div>
+<aside>안녕하세요. 2026학년도 강릉더나은교육지구 수업나눔 공동체, 특수 유초이음 더배움공동체의 발표를 맡은 (강릉오성학교 김정은 / 하슬라유치원 김하늘)입니다. 저희는 유치원과 초등학교 특수교사들이 모여, 특수교육대상 학생의 유초이음을 함께 고민하고 수업으로 실천해 보았습니다. 오늘은 그 이야기를 20분 정도 나누고, 이어서 질문을 받겠습니다.</aside>
+</section>
+<section data-transition="fade" id="agenda">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">CONTENTS</p></div>
+<h2 class="ttl blurin" style="--i:1">오늘 나눌 이야기</h2>
+<div class="uline"></div>
+</div>
+<div class="row4">
+<div class="card cy ag rise" style="--i:0"><div class="badge" style="--i:0"><img class="ico" src="assets/1f4081399867.webp" alt=""></div><p class="ag-n">01</p><h3>같은 고민에서<br>시작된 걸음</h3><p class="t">왜 ‘특수’ 유초이음인가</p></div>
+<div class="card cb ag rise" style="--i:1"><div class="badge" style="--i:1"><img class="ico" src="assets/6949a20bc750.webp" alt=""></div><p class="ag-n">02</p><h3>이음으로 만난<br>공동체</h3><p class="t">유치원과 학교, 4쌍의 짝</p></div>
+<div class="card cp ag rise" style="--i:2"><div class="badge" style="--i:2"><img class="ico" src="assets/8e6b31fb3988.webp" alt=""></div><p class="ag-n">03</p><h3>수업 이야기</h3><p class="t">함께 나누며 얻은 것</p></div>
+<div class="card cm ag rise" style="--i:3"><div class="badge" style="--i:3"><img class="ico" src="assets/3d3a4fd9f977.webp" alt=""></div><p class="ag-n">04</p><h3>특수 유초이음<br>이어갈 이유</h3><p class="t">공통점과 발전 가능성</p></div>
+</div>
+<aside>발표는 네 부분으로 나누어 말씀드리겠습니다. 먼저 저희가 어떤 고민에서 출발했는지, 다음으로 그 고민으로 어떻게 공동체와 팀을 꾸렸는지, 세 번째로 오늘 발표의 중심인 네 팀의 수업 이야기, 마지막으로 수업을 하며 발견한 것과 특수 유초이음을 이어가야 할 이유를 말씀드리겠습니다.</aside>
+</section>
+<section id="d1" class="divider" data-transition="fade">
+<img class="bg bgzoom" src="assets/d794c11a95e2.webp" alt="">
+<div class="veil"></div>
+<div class="dv-prog fadein" style="--i:4"><p class="dv-step on">01 같은 고민에서 시작된 걸음</p><p class="dv-step">02 이음으로 만난 공동체</p><p class="dv-step">03 수업 이야기</p><p class="dv-step">04 이어갈 이유</p></div>
+<div class="dv-row">
+<p class="dv-big pop" style="--i:0">01</p>
+<div class="dv-bar fadein" style="--i:1"></div>
+<div class="dv-col">
+<h2 class="dv-t blurin" style="--i:2">같은 고민에서 시작된 걸음</h2>
+<p class="dv-s rise" style="--i:3">왜 ‘특수’ 유초이음이어야 했을까요?</p>
+</div>
+</div>
+<aside>먼저, 저희가 어떻게 시작하게 되었는지부터 말씀드리겠습니다.</aside>
+</section>
+<section data-transition="fade" id="worry">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 01 · 같은 고민에서 시작된 걸음</p></div>
+<h2 class="ttl blurin" style="--i:1">서로의 고민을 꺼내 보니</h2>
+<div class="uline"></div>
+</div>
+<div class="row3">
+<div class="card cy wc fragment" data-fragment-index="1"><div class="badge" style="--i:0"><img class="ico" src="assets/e6a830d17639.webp" alt="유치원 특수교사 그림"></div><p class="pill">유치원 특수교사</p><p class="t">아이를 진급시킬 때 학교생활이<br>무엇이 다른지 잘 몰라, 상담과<br>기초생활 연습을 준비하기 어려웠어요.</p></div>
+<div class="card cb wc fragment" data-fragment-index="2"><div class="badge" style="--i:0"><img class="ico" src="assets/25979ac48957.webp" alt="초등 특수교사 그림"></div><p class="pill">초등 특수교사</p><p class="t">신입생을 받을 때마다 적응기간이 너무 길거나, 적응을 어려워하는 아이들이 많았어요.</p></div>
+<div class="card cp wc fragment" data-fragment-index="3"><div class="badge" style="--i:0"><img class="ico" src="assets/1f4081399867.webp" alt="혼자 앉아 친구들을 바라보는 아이 그림"></div><p class="pill">함께 본 장면</p><p class="t">일반 유초이음교육에 우리 아이들이<br>참여하지 못하는 모습을<br>너무 많이 보았어요.</p></div>
+</div>
+<p class="note fragment" data-fragment-index="4" style="margin-top:44px;">유특과 초특이 한자리에 모이기 쉽지 않았기에, 함께 붙잡을 공통의 주제를 찾고 싶었습니다.</p>
+<aside>처음 만났을 때 저희는 바로 주제부터 정하지 않았습니다. 대신 각자의 교실에서 겪고 있는 고민과 어려움을 먼저 꺼내 놓았습니다. (클릭) 유치원 선생님들은 아이를 학교로 보낼 때 학교생활이 무엇이 다른지 잘 몰라서, 상담이나 기초생활 연습을 어떻게 준비해야 할지 막막하다고 하셨습니다. (클릭) 초등 선생님들은 신입생을 받을 때마다 적응기간이 길어지거나 적응을 힘들어하는 아이들을 많이 만난다고 하셨습니다. (클릭) 유초이음 교육을 실시 할 때 특수 아이들은 그 안에 잘 참여하지 못하는 모습을 공통적으로 보았습니다. (클릭) 이야기를 나눌수록 공감이 이어졌고, 그 안에서 공통된 고민을 하나씩 찾아갈 수 있었습니다.</aside>
+</section>
+<section id="statement" class="stmt" data-transition="fade" style="justify-content:center;">
+<img class="scene" src="assets/b8379efa8c73.webp" alt="유치원과 초등학교 사이 무지개 다리를 아이들이 함께 건너는 그림">
+<div style="width:820px; display:flex; flex-direction:column;">
+<p class="eyebrow rise" style="--i:0">왜 ‘특수’ 유초이음인가</p>
+<h2 class="st-t blurin" style="--i:1; font-size:76px; line-height:1.25;">연계가 가장 필요한<br>아이들이, 연계에서<br><span style="color:#2F72B3;">가장 멀리</span> 있었습니다.</h2>
+<div class="uline" style="margin-top:28px;"></div>
+<p class="st-s rise" style="--i:3; width:820px; margin-top:28px;">그래서 유치원과 초등학교 특수교사가 함께<br>‘특수’ 유초이음을 시작했습니다.</p>
+</div>
+<aside>그렇게 찾은 공통점은 하나로 모였습니다. 연계가 가장 필요한 아이들이, 정작 연계에서 가장 멀리 있었다는 것입니다. 유치원에서 초등학교로 넘어가는 시기는 모든 아이에게 큰 변화지만, 특수교육대상 유아에게는 익숙해진 의사소통 방식과 참여 방법, 일상생활 지원이 새 환경에서도 이어지는 것이 특히 중요합니다. 그래서 저희는 이 고민을 그대로 공동체의 주제로 삼아, '특수' 유초이음을 시작했습니다.</aside>
+</section>
+<section data-transition="fade" id="community">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 01 · 같은 고민에서 시작된 걸음</p></div>
+<h2 class="ttl blurin" style="--i:1">특수 유초이음 더배움공동체</h2>
+<div class="uline"></div>
+<p class="lead">서로 다른 교육현장에서 함께 계획하고, 함께 실천하며, 함께 성장하는 특수교사 공동체예요.</p>
+</div>
+<div class="dir rise" style="--i:2">
+<p class="dir-lab">운영의 방향</p>
+<p class="dir-big"><span class="hl" style="--d:0">협력적 수업 나눔</span>으로 <span class="hl" style="--d:1">학교급 간 이해</span>를 높이고,<br>배움과 성장의 <span class="hl" style="--d:2">연속성</span>을 지원하는 전문성을 키워요.</p>
+<div class="dir-flow">
+<p class="dir-step cy pop" style="--i:5"><b>1</b>협력적 수업 나눔</p><p class="dir-ar fadein" style="--i:6">→</p>
+<p class="dir-step cb pop" style="--i:6"><b>2</b>학교급 간 교육 이해</p><p class="dir-ar fadein" style="--i:7">→</p>
+<p class="dir-step cm pop" style="--i:7"><b>3</b>배움·성장의 연속성 지원</p>
+</div>
+</div>
+<div class="stat3">
+<div class="stat cy pop" style="--i:8"><p class="num n">8명</p><p class="t">유치원 특수교사 4명<br>초등 특수교사 4명</p></div>
+<div class="stat cb pop" style="--i:9"><p class="num n">4팀</p><p class="t">유치원과 학교가<br>1:1로 짝지은 협력팀</p></div>
+<div class="stat cp pop" style="--i:10"><p class="num">대면</p><p class="t">모든 모임을<br>직접 만나서 함께</p></div>
+</div>
+<aside>저희 공동체는 유치원 특수교사 4명과 초등 특수교사 4명, 모두 8명으로 이뤄졌습니다. 운영 방향은 협력적 수업 나눔으로 학교급 간 이해를 높이고, 아이들의 배움과 성장이 끊기지 않고 이어지도록 지원하는 교수·학습 전문성을 키우는 것이었습니다. 유치원과 학교가 1:1로 짝을 지어 네 팀을 만들었고, 모든 모임은 직접 만나서 진행했습니다.</aside>
+</section>
+<section data-transition="fade" id="process">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 01 · 같은 고민에서 시작된 걸음</p></div>
+<h2 class="ttl blurin" style="--i:1">이렇게 함께 걸어왔어요</h2>
+<div class="uline"></div>
+<p class="lead">고민을 나누는 데서 시작해, 각자의 교실에서 실천하고 다시 함께 돌아보았어요.</p>
+</div>
+<div class="steps">
+<div class="step slidein" style="--i:0"><div class="sc cy"><p class="sn">1</p></div><h3 class="sl">고민 나눔</h3><p class="sd">유특·초특이<br>각자의 고민 꺼내기</p></div>
+<div class="sa-wrap slidein" style="--i:0.5"><x-shape kind="arrow-right" class="sa"></x-shape></div>
+<div class="step slidein" style="--i:1"><div class="sc cb"><p class="sn">2</p></div><h3 class="sl">팀 구성</h3><p class="sd">사례가 닮은 유치원과<br>학교가 한 팀으로</p></div>
+<div class="sa-wrap slidein" style="--i:1.5"><x-shape kind="arrow-right" class="sa"></x-shape></div>
+<div class="step slidein" style="--i:2"><div class="sc cp"><p class="sn">3</p></div><h3 class="sl">주제·방법 협의</h3><p class="sd">팀별 수업 주제와<br>매체 정하기</p></div>
+<div class="sa-wrap slidein" style="--i:2.5"><x-shape kind="arrow-right" class="sa"></x-shape></div>
+<div class="step slidein" style="--i:3"><div class="sc cm"><p class="sn">4</p></div><h3 class="sl">실천</h3><p class="sd">각자의 교실에서<br>수업 운영하기</p></div>
+<div class="sa-wrap slidein" style="--i:3.5"><x-shape kind="arrow-right" class="sa"></x-shape></div>
+<div class="step slidein" style="--i:4"><div class="sc cy"><p class="sn">5</p></div><h3 class="sl">사례 나눔</h3><p class="sd">지도안과 과정,<br>학생 반응 공유</p></div>
+<div class="sa-wrap slidein" style="--i:4.5"><x-shape kind="arrow-right" class="sa"></x-shape></div>
+<div class="step slidein" style="--i:5"><div class="sc cb"><p class="sn">6</p></div><h3 class="sl">성찰</h3><p class="sd">효과와 개선점,<br>실천 방안 논의</p></div>
+</div>
+<aside>운영은 이런 흐름으로 진행했습니다. 고민 나눔에서 출발해, 사례가 닮은 유치원과 학교끼리 팀을 꾸리고, 팀별로 수업 주제와 매체를 협의했습니다. 그다음 각자의 교실에서 실제로 수업을 하고, 다시 모여 지도안과 학생 반응을 나누며 효과와 개선점을 함께 성찰했습니다.</aside>
+</section><section id="d2" class="divider" data-transition="fade">
+<img class="bg bgzoom" src="assets/d794c11a95e2.webp" alt="">
+<div class="veil"></div>
+<div class="dv-prog fadein" style="--i:4"><p class="dv-step">01 같은 고민에서 시작된 걸음</p><p class="dv-step on">02 이음으로 만난 공동체</p><p class="dv-step">03 수업 이야기</p><p class="dv-step">04 이어갈 이유</p></div>
+<div class="dv-row">
+<p class="dv-big pop" style="--i:0">02</p>
+<div class="dv-bar fadein" style="--i:1"></div>
+<div class="dv-col">
+<h2 class="dv-t blurin" style="--i:2">이음으로 만난 공동체</h2>
+<p class="dv-s rise" style="--i:3">사례와 고민이 닮은 유치원과 학교가 한 팀이 되었어요</p>
+</div>
+</div>
+<aside>팀은 이렇게 나누었습니다.</aside>
+</section>
+<section id="teams" data-transition="fade">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 02 · 이음으로 만난 공동체</p></div>
+<h2 class="ttl blurin" style="--i:1">팀마다 다른 주제, 다른 매체</h2>
+<div class="uline"></div>
+</div>
+<div class="grid2">
+<div class="card cy tm pop" style="--i:1">
+<div class="tm-top"><p class="pill">1팀</p></div>
+<h3 class="tm-name">눈으로 보는 초등학교</h3>
+<p class="tm-topic">학교 소개 자료 · 공간 꾸미기</p>
+<div class="tm-pair"><h3>하슬라유치원</h3><img src="assets/6949a20bc750.webp" alt="" style="width:72px; height:25px; object-fit:contain;"><h3>성덕초등학교</h3></div>
+</div>
+<div class="card cb tm pop" style="--i:2">
+<div class="tm-top"><p class="pill">2팀</p></div>
+<h3 class="tm-name">오솔길</h3>
+<p class="tm-topic">질문 · 답변 영상</p>
+<div class="tm-pair"><h3>솔향유치원</h3><img src="assets/6949a20bc750.webp" alt="" style="width:72px; height:25px; object-fit:contain;"><h3>강릉오성학교</h3></div>
+</div>
+<div class="card cp tm pop" style="--i:3">
+<div class="tm-top"><p class="pill">3팀</p></div>
+<h3 class="tm-name">그림책 타고 초등학교로!</h3>
+<p class="tm-topic">질문 편지 · 답장 편지</p>
+<div class="tm-pair"><h3>늘해랑유치원</h3><img src="assets/6949a20bc750.webp" alt="" style="width:72px; height:25px; object-fit:contain;"><h3>모산초등학교</h3></div>
+</div>
+<div class="card cm tm pop" style="--i:4">
+<div class="tm-top"><p class="pill">4팀</p></div>
+<h3 class="tm-name">눈 떠보니 초등학교</h3>
+<p class="tm-topic">함께 만나 사진 이름표 만들기</p>
+<div class="tm-pair"><h3>유천초병설유치원</h3><img src="assets/6949a20bc750.webp" alt="" style="width:72px; height:25px; object-fit:contain;"><h3>유천초등학교</h3></div>
+</div>
+</div>
+<p class="note rise" style="--i:6; margin-top:28px;">사례와 고민이 닮은 유치원과 학교가 짝을 이루어, 팀마다 주제와 매체를 정하고 각자의 교실에서 실제로 수업했어요.</p>
+<aside>'눈으로 보는 초등학교'는 하슬라유치원과 성덕초, '오솔길'은 솔향유치원과 강릉오성학교, '그림책 타고 초등학교로!'는 늘해랑유치원과 모산초, '눈 떠보니 초등학교'는 유천초병설유치원과 유천초입니다. 팀마다 아이들의 특성과 교실 상황이 달랐기 때문에, 주제와 매체도 팀별로 다르게 정했습니다.</aside>
+</section>
+<section id="d3" class="divider" data-transition="fade">
+<img class="bg bgzoom" src="assets/d794c11a95e2.webp" alt="">
+<div class="veil"></div>
+<div class="dv-prog fadein" style="--i:4"><p class="dv-step">01 같은 고민에서 시작된 걸음</p><p class="dv-step">02 이음으로 만난 공동체</p><p class="dv-step on">03 수업 이야기</p><p class="dv-step">04 이어갈 이유</p></div>
+<div class="dv-row">
+<p class="dv-big pop" style="--i:0">03</p>
+<div class="dv-bar fadein" style="--i:1"></div>
+<div class="dv-col">
+<h2 class="dv-t blurin" style="--i:2">수업 이야기</h2>
+<p class="dv-s rise" style="--i:3">각자의 교실에서 실천하고, 함께 모여 나눈 이야기</p>
+</div>
+</div>
+<aside>네 팀은 각자의 교실에서 수업을 실천했고, 결과물을 주고받거나 직접 만나며 두 교실을 이었습니다.</aside>
+</section>
+<section data-transition="fade" id="case1">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 03 · 수업 이야기 · 1팀</p></div>
+<div class="tline blurin" style="--i:1"><h2 class="ttl tname">눈으로 보는 초등학교</h2><span class="tsub-sch">하슬라유치원 × 성덕초등학교</span></div>
+<p class="tsub-topic rise" style="--i:2">학교 소개 자료로 이어진 두 교실</p>
+</div>
+<div class="case">
+<div class="case-col">
+<img class="case-ph fadein" style="--i:0" src="assets/53aa7339ae5e.webp" alt="성덕초등학교 학생이 우리 학교 소개 자료를 발표하는 모습">
+<div class="card cb case-card rise" style="--i:1">
+<p class="pill">성덕초등학교 · 초등 특수학급 5명</p>
+<h3>우리 학교를 소개해요</h3>
+<p class="t"><span class="case-k">활동</span> 학교 장소 사진과 하는 일을 연결해 소개 자료와 환영 카드 만들기</p>
+<p class="t"><span class="case-k">지원</span> 사진 가리키기·낱말 카드·문장 중 나에게 맞는 방법 고르기</p>
+</div>
+</div>
+<div class="case-mid pop" style="--i:2"><p class="case-lab">학교 소개 자료<br>환영 카드</p><x-shape kind="arrow-right" class="case-ar"></x-shape></div>
+<div class="case-col">
+<img class="case-ph fadein" style="--i:3" src="assets/1810829b2df6.webp" alt="하슬라유치원 유아들이 초등학교 공간 그림을 살펴보는 모습">
+<div class="card cy case-card rise" style="--i:4">
+<p class="pill">하슬라유치원 · 유아 4명</p>
+<h3>초등학교의 특별한 공간을 꾸며요</h3>
+<p class="t"><span class="case-k">활동</span> 학교소개서로 도서관·과학실·컴퓨터실·체육관을 살펴보고<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;필요한 물건 스티커 붙이기</p>
+<p class="t"><span class="case-k">지원</span> 가리키기·고르기·붙이기, 선택지 줄이기, 충분히 기다려 주기</p>
+</div>
+</div>
+</div>
+<aside>먼저, '눈으로 보는 초등학교'입니다. 성덕초 특수학급 학생들이 우리 학교를 소개했습니다. 학교 장소 사진과 그곳에서 하는 일을 연결해 소개 자료와 환영 카드를 만들었고, 다양한 표현방법으로 참여했습니다. 이 자료를 받은 하슬라유치원 유아들은 유치원에는 없는 도서관, 과학실, 컴퓨터실, 체육관을 살펴보고, 공간마다 필요한 물건을 붙이며 초등학교의 공간을 꾸몄습니다. 직접 만나지 않아도 결과물로 두 교실이 이어질 수 있었지만, 반응을 주고받기에는 아쉬움이 있어 답장 카드나 실제 학교 방문으로 넓혀 보고 싶다는 이야기가 나왔습니다.</aside>
+</section>
+<section data-transition="fade" id="case2">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 03 · 수업 이야기 · 2팀</p></div>
+<div class="tline blurin" style="--i:1"><h2 class="ttl tname">오솔길</h2><span class="tsub-sch">솔향유치원 × 강릉오성학교</span></div>
+<p class="tsub-topic rise" style="--i:2">동생의 질문에 영상으로 답해요</p>
+</div>
+<div class="case">
+<div class="case-col">
+<img class="case-ph fadein" style="--i:0" src="assets/60f79bbc8144.webp" alt="솔향유치원 유아들이 만든 미니북을 들고 있는 모습">
+<div class="card cy case-card rise" style="--i:1">
+<p class="pill">솔향유치원 · 유아 5명</p>
+<h3>특수학교가 궁금해요</h3>
+<p class="t"><span class="case-k">활동</span> 유치원 하루를 떠올리고 등원·식사·하교 질문 만들기,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;주제별 미니북 만들기</p>
+<p class="t"><span class="case-k">지원</span> 그림 자료와 글자 가이드라인, 스위치 토커 등 각자의 표현 방법</p>
+</div>
+</div>
+<div class="case-mid pop" style="--i:2"><p class="case-lab">질문</p><x-shape kind="arrow-right" class="case-ar"></x-shape><x-shape kind="arrow-left" class="case-arl"></x-shape><p class="case-lab">답변 영상</p></div>
+<div class="case-col">
+<img class="case-ph fadein" style="--i:3" src="assets/313ccd463b82.webp" alt="강릉오성학교 학생이 태블릿 웹앱으로 답변 영상을 만드는 모습">
+<div class="card cb case-card rise" style="--i:4">
+<p class="pill">강릉오성학교 · 초등 4학년</p>
+<h3>동생에게 답변 영상을 보내요</h3>
+<p class="t"><span class="case-k">활동</span> 질문 카드 읽고 경험 떠올리기,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;알맞은 장소에서 촬영해 웹앱으로 답변 영상 만들기</p>
+<p class="t"><span class="case-k">지원</span> 수준별 목표 3단계, 사진만 넣으면 완성되는 웹앱</p>
+</div>
+</div>
+</div>
+<aside>다음으로 '오솔길'은 솔향유치원과 강릉오성학교입니다. 솔향유치원 유아는 자신의 하루를 떠올리며 등원, 식사, 하교에 대한 질문을 만들고, 아이마다 특성에 맞는 다른 표현 방법을 사용해 주제별 미니북으로 정리했습니다. 오성학교 4학년 학생들은 그 질문 카드를 읽고 자기 경험을 떠올린 뒤, 학교 곳곳 알맞은 장소에서 사진과 영상을 찍어 웹앱으로 답변 영상을 만들어 보냈습니다. 사진이나 영상을 직접 촬영해 영상으로 완성되는 웹앱을 활용해 학생들이 직접 참여할 수 있게 했습니다. 확장 활동으로 질문과 답변을 넘어, 실제 학교 공간과 일과를 직접 경험하는 활동을 하면 좋겠다는 의견을 나누었습니다.</aside>
+</section>
+<section data-transition="fade" id="case3">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 03 · 수업 이야기 · 3팀</p></div>
+<div class="tline blurin" style="--i:1"><h2 class="ttl tname">그림책 타고 초등학교로!</h2><span class="tsub-sch">늘해랑유치원 × 모산초등학교</span></div>
+<p class="tsub-topic rise" style="--i:2">편지로 묻고 답해요</p>
+</div>
+<div class="case">
+<div class="case-col">
+<img class="case-ph fadein" style="--i:0" src="assets/56507aa6d876.webp" alt="늘해랑유치원 유아가 편지를 쓰는 모습">
+<div class="card cp case-card rise" style="--i:1">
+<p class="pill">늘해랑유치원 · 5세 유아 1명</p>
+<h3>형님에게 편지로 물어봐요</h3>
+<p class="t"><span class="case-k">활동</span> 그림책으로 다른 점 알기,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;질문 그림 카드 3장 골라 단어로 편지 쓰기</p>
+<p class="t"><span class="case-k">지원</span> 시각적 질문 선택 카드, 핵심 단어 따라 쓰기</p>
+</div>
+</div>
+<div class="case-mid pop" style="--i:2"><p class="case-lab">질문 편지</p><x-shape kind="arrow-right" class="case-ar"></x-shape><x-shape kind="arrow-left" class="case-arl"></x-shape><p class="case-lab">답장 편지</p></div>
+<div class="case-col">
+<img class="case-ph fadein" style="--i:3" src="assets/9b30a538e68f.webp" alt="모산초등학교 학생들이 유치원에서 온 질문을 화면으로 보는 모습">
+<div class="card cm case-card rise" style="--i:4">
+<p class="pill">모산초등학교 · 초등 특수학급 3명</p>
+<h3>동생에게 답장을 써요</h3>
+<p class="t"><span class="case-k">활동</span> 1년 동안의 학교생활 사진을 보며<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;수업·쉬는 시간·즐거운 일로 나눠 답장 쓰기</p>
+<p class="t"><span class="case-k">지원</span> 자신이 나온 사진 제시, 따라 쓰기·따라 말하기</p>
+</div>
+</div>
+</div>
+<aside>'그림책 타고 초등학교로!'는 늘해랑유치원과 모산초입니다. 늘해랑유치원 유아는 그림책으로 유치원과 초등학교의 다른 점을 알아보고, 궁금한 질문 그림 카드를 골라 모산초의 학생들에게 편지를 썼습니다. 모산초 학생들은 1년 동안의 학교생활 사진을 보며 수업 시간, 쉬는 시간, 즐거운 일로 나누어 자신이 나온 사진을 보며 따라 쓰고 따라 말하는 방식으로 답장을 썼습니다. 늘해랑유치원 유아들은 답장을 받으며 입학에 대한 기대가 커졌으나, 준비한 질문 카드 밖의 궁금증까지 끌어내기는 어려웠다는 점이 과제로 남았습니다.</aside>
+</section>
+<section data-transition="fade" id="case4">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 03 · 수업 이야기 · 4팀</p></div>
+<div class="tline blurin" style="--i:1"><h2 class="ttl tname">눈 떠보니 초등학교</h2><span class="tsub-sch">유천초병설유치원 × 유천초등학교</span></div>
+<p class="tsub-topic rise" style="--i:2">한 교실에서 만나, 내 자리를 찾아요</p>
+</div>
+<div class="case">
+<div class="case-col">
+<img class="case-ph fadein" style="--i:0" src="assets/4a1621ab2915.webp" alt="유천초병설유치원 유아들이 사진 이름표를 오리는 모습">
+<div class="card cy case-card rise" style="--i:1">
+<p class="pill">유천초병설유치원 · 유아 3명</p>
+<h3>초등학교 교실에서 내 자리를 찾아요</h3>
+<p class="t"><span class="case-k">활동</span> 내 얼굴과 이름을 찾아 사진 이름표 만들기,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;이름표가 붙은 내 자리를 찾아 앉기</p>
+<p class="t"><span class="case-k">지원</span> 글자 대신 얼굴 사진을 단서로, 짝꿍의 신체적 도움</p>
+</div>
+</div>
+<div class="case-mid pop" style="--i:2"><img src="assets/6949a20bc750.webp" alt="" style="width:160px; height:56px; object-fit:contain;"><p class="case-lab">한 교실에서<br>함께 만나요</p></div>
+<div class="case-col">
+<img class="case-ph fadein" style="--i:3" src="assets/5957c0ae6eb2.webp" alt="유천초등학교 형님이 동생과 사진 이름표를 함께 고르는 모습">
+<div class="card cb case-card rise" style="--i:4">
+<p class="pill">유천초등학교 · 초등 3명</p>
+<h3>1:1 멘토가 되어 도와줘요</h3>
+<p class="t"><span class="case-k">활동</span> 태블릿으로 동생 얼굴 찍기,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;손잡고 자리까지 안내하고 칭찬 스티커 붙여 주기</p>
+<p class="t"><span class="case-k">지원</span> 두 학교 선생님의 함께 수업, 칭찬과 강화물로 성공 경험 만들기</p>
+</div>
+</div>
+</div>
+<aside>'눈 떠보니 초등학교'는 유천초병설유치원과 유천초입니다. 이 팀은 두 선생님이 함께 수업하며 아이들이 직접 만났습니다. 초등학교에서는 내 자리가 정해져 있다는 것이 적응의 첫걸음이라고 보고, 유아와 초등학생이 1:1 짝꿍이 되었습니다. 초등학생들이 태블릿으로 동생 얼굴을 찍어 사진 이름표를 함께 만들고, 손을 잡고 이름표가 붙은 자리까지 안내한 뒤 칭찬 스티커를 붙여 주었습니다. 낯선 교실에서 긴장하던 유아들이 형님들 덕분에 편안해졌고, 내 자리가 생겼다는 소속감을 보였습니다. 짝끼리 친해질 시간이 짧았던 점은 아쉬워, 다음에는 놀이 활동을 먼저 하고 유치원에서도 이름표로 자리 찾기를 이어가기로 했습니다.</aside>
+</section>
+<section data-transition="fade" id="reflect">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 03 · 수업 이야기</p></div>
+<h2 class="ttl blurin" style="--i:1">네 팀의 수업을 함께 나누며</h2>
+<div class="uline"></div>
+</div>
+<p class="sf-lab rise" style="--i:2;margin:0 0 14px;">이렇게 나눴어요</p>
+<div class="sflow"><p class="sf-step slidein" style="--i:0"><b>1</b>지도안·수업 과정 공유</p><p class="sf-step slidein" style="--i:1"><b>2</b>학생 반응 나눔</p><p class="sf-step slidein" style="--i:2"><b>3</b>효과와 개선점 성찰</p></div>
+<p class="sf-lab slidein" style="--i:3.2;margin:36px 0 14px;">나누며 얻은 것</p>
+<div class="row3">
+<div class="card cb fragment"><div class="badge" style="--i:0"><img class="ico" src="assets/6949a20bc750.webp" alt=""></div><h3>서로의 현장을<br>알게 되었어요</h3><p class="t">유치원과 초등학교의 교육과정, 하루 일과,<br>학습 환경이 어떻게 다른지<br>서로의 수업을 보며 이해했어요.</p></div>
+<div class="card cy fragment"><div class="badge" style="--i:0"><img class="ico" src="assets/6cb12f89b8ef.webp" alt=""></div><h3>고민이 서로<br>이어져 있었어요</h3><p class="t">유치원의 진급 고민과<br>학교의 입학·적응 고민이<br>결국 같은 아이를 향하고 있었어요.</p></div>
+<div class="card cm fragment"><div class="badge" style="--i:0"><img class="ico" src="assets/d1b3ed387676.webp" alt=""></div><h3>교사가 먼저<br>이어졌어요</h3><p class="t">학교급을 넘어 특수교사가 함께 계획하고,&nbsp;<br>실천하고, 성찰하는 경험이 되었어요.</p></div>
+</div>
+<aside>이렇게 각자의 교실에서 수업을 마친 뒤 다시 모였습니다. 지도안과 수업 과정을 공유하고, 학생들의 반응을 나누고, 효과와 개선점을 함께 성찰했습니다. (클릭) 그 과정에서 얻은 것은 세 가지였습니다. 먼저, 서로의 수업을 보며 유치원과 초등학교의 교육과정, 하루 일과, 학습 환경이 어떻게 다른지 알게 되었습니다. (클릭) 또 유치원의 진급 고민과 학교의 입학·적응 고민이 따로가 아니라, 결국 같은 아이를 향하고 있다는 것을 확인했습니다. (클릭) 무엇보다 학교급을 넘어 특수교사가 먼저 이어지는 경험이었습니다.</aside>
+</section>
+<section id="d4" class="divider" data-transition="fade">
+<img class="bg bgzoom" src="assets/d794c11a95e2.webp" alt="">
+<div class="veil"></div>
+<div class="dv-prog fadein" style="--i:4"><p class="dv-step">01 같은 고민에서 시작된 걸음</p><p class="dv-step">02 이음으로 만난 공동체</p><p class="dv-step">03 수업 이야기</p><p class="dv-step on">04 이어갈 이유</p></div>
+<div class="dv-row">
+<p class="dv-big pop" style="--i:0">04</p>
+<div class="dv-bar fadein" style="--i:1"></div>
+<div class="dv-col">
+<h2 class="dv-t blurin" style="--i:2">특수 유초이음,<br>이어갈 이유</h2>
+<p class="dv-s rise" style="--i:3">각자의 자리에서 수업해 보고 발견한 것</p>
+</div>
+</div>
+<aside>마지막으로, 수업을 하며 발견한 것과 특수 유초이음을 이어가야 할 이유를 말씀드리겠습니다.</aside>
+</section>
+<section data-transition="fade" id="common">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 04 · 특수 유초이음, 이어갈 이유</p></div>
+<h2 class="ttl blurin" style="--i:1">네 교실에서 찾은 공통점</h2>
+<div class="uline"></div>
+</div>
+<div class="row4">
+<div class="card cy fragment" style="padding:40px 36px;"><div class="badge" style="--i:0"><img class="ico" src="assets/9b02a46255ba.webp" alt=""></div><h3 style="font-size:38px;">다양한<br>참여 방식</h3><p class="t">같은 활동도 학생마다<br>다른 방식으로 참여해요</p></div>
+<div class="card cb fragment" style="padding:40px 36px;"><div class="badge" style="--i:0"><img class="ico" src="assets/3d3a4fd9f977.webp" alt=""></div><h3 style="font-size:38px;">과제분석</h3><p class="t">활동을 작은 단계로 나누어 하나씩 해내요</p></div>
+<div class="card cp fragment" style="padding:40px 36px;"><div class="badge" style="--i:0"><img class="ico" src="assets/5302db839a71.webp" alt=""></div><h3 style="font-size:38px;">시각지원<br>다양화</h3><p class="t">사진·영상·그림으로<br>말보다 먼저 보여 줘요</p></div>
+<div class="card cm fragment" style="padding:40px 36px;"><div class="badge" style="--i:0"><img class="ico" src="assets/5c5b2168913b.webp" alt=""></div><h3 style="font-size:38px;">실제 경험<br>중심</h3><p class="t">실제 장소와 장면에서 직접 경험해요</p></div>
+</div>
+<p class="note fragment" style="margin-top:44px; align-self:center;">학교급은 달라도, 우리 아이들에게 필요한 지원의 방향은 같았습니다.</p>
+<aside>네 팀의 수업은 주제도, 매체도, 아이들도 모두 달랐습니다. 그런데 나란히 놓고 보니 공통점이 보였습니다. (클릭) 같은 활동도 학생마다 다른 방식으로 참여할 수 있게 했고, (클릭) 활동을 작은 단계로 나누어 하나씩 해낼 수 있게 했으며, (클릭) 사진, 영상, 그림으로 말보다 먼저 보여 주었고, (클릭) 실제 장소와 장면에서 직접 경험하게 했습니다. 학교급과 방법은 달라도, 우리 아이들에게 필요한 지원은 같은 방향을 바라보고 있었습니다.</aside>
+</section>
+<section data-transition="fade" id="why">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 04 · 특수 유초이음, 이어갈 이유</p></div>
+<h2 class="ttl blurin" style="--i:1">유초이음은 모두에게 중요하지만,<br><span style="color:#2F72B3;">특수교육에서는 더욱 강조되어야 할 과제</span>입니다</h2>
+<div class="uline"></div>
+</div>
+<div class="row3">
+<div class="card cb fragment" ><div class="badge" style="--i:0"><img class="ico" src="assets/6949a20bc750.webp" alt=""></div><p class="pill">연속성</p><p class="t">이미 익숙해진 의사소통 방식,<br>학습 참여 방법, 일상생활 지원이<br>새 환경에서도 이어져야 해요.</p></div>
+<div class="card cy fragment" ><div class="badge" style="--i:0"><img class="ico" src="assets/5c5b2168913b.webp" alt=""></div><p class="pill">적응</p><p class="t">환경이 바뀌면 적응기간이 길어지거나<br>적응을 어려워하는 아이들이 많아요.</p></div>
+<div class="card cp fragment" ><div class="badge" style="--i:0"><img class="ico" src="assets/f17ee38044c7.webp" alt=""></div><p class="pill">참여</p><p class="t">일반 유초이음 활동만으로는 우리 아이들이 함께하기 어려웠어요.</p></div>
+</div>
+<aside>그래서 저희는 유초이음은 모든 아이에게 중요하지만, 연계와 이음이 가장 중요한 특수교육에서는 더욱 강조되어야 할 과제라고 생각합니다. (클릭) 이미 익숙해진 의사소통 방식과 참여 방법, 일상생활 지원이 새 환경에서도 이어져야 하고, (클릭) 환경이 바뀌면 적응이 길어지거나 어려워하는 아이들이 많으며, (클릭) 일반 유초이음 활동만으로는 우리 아이들이 함께하기 어렵기 때문입니다.</aside>
+</section>
+<section data-transition="fade" id="future">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 04 · 특수 유초이음, 이어갈 이유</p></div>
+<h2 class="ttl blurin" style="--i:1">학교마다 ‘정해진 자료’가 있다면</h2>
+<div class="uline"></div>
+<p class="lead">입학하는 아이마다 처음부터 다시 시작하지 않도록, 사례를 자료로 남겨 두려 해요.</p>
+</div>
+<div class="fut">
+<div class="card cy fragment" data-fragment-index="0"><div class="badge" style="--i:0"><img class="ico" src="assets/8e6b31fb3988.webp" alt=""></div><p class="pill">지금</p><h3>네 쌍의 수업 사례</h3><p class="t">각자의 자리에서 실제로 수업해 보고 나눈 사례와 고민</p></div>
+<div class="fut-ar fragment" data-fragment-index="1"><x-shape kind="arrow-right" class="fut-a"></x-shape></div>
+<div class="card cb fragment" data-fragment-index="1"><div class="badge" style="--i:0"><img class="ico" src="assets/01d29b9b167c.webp" alt=""></div><p class="pill">다음</p><h3>학교별 일반화 자료</h3><p class="t">전이 체크리스트, 학교 소개 자료처럼 학교마다 갖춰 두는 자료</p></div>
+<div class="fut-ar fragment" data-fragment-index="2"><x-shape kind="arrow-right" class="fut-a"></x-shape></div>
+<div class="card cm fragment" data-fragment-index="2"><div class="badge" style="--i:0"><img class="ico" src="assets/3d3a4fd9f977.webp" alt=""></div><p class="pill">앞으로</p><h3>해마다 이어지는 유초이음</h3><p class="t">새 학년이 될 때마다 꺼내 쓰는 특수 유초이음</p></div>
+</div>
+<p class="big-line fragment" data-fragment-index="3">이번 공동체에서, 특수 유초이음의 큰 가능성을 보았습니다.</p>
+<aside>이번 공동체를 하며 특수 유초이음의 필요성과 함께 큰 가능성을 느꼈습니다. (클릭) 지금 저희에게는 네 팀이 실제로 수업해 보고 나눈 사례와 고민이 있습니다. (클릭) 이것을 전이 체크리스트나 학교 소개 자료처럼 학교마다 갖춰 두는 일반화 자료로 만들면, (클릭) 새 학년이 될 때마다 꺼내 쓰는, 해마다 이어지는 유초이음이 될 수 있습니다. 입학하는 아이마다 처음부터 다시 시작하지 않아도, 특수교육대상 학생의 연계가 자연스럽게 이어질 수 있다고 생각합니다.</aside>
+</section>
+<section data-transition="fade" id="pamphlet">
+<div class="head">
+<div class="eb"><x-shape kind="ellipse" class="dot"></x-shape><p class="eyebrow rise" style="--i:0">PART 04 · 특수 유초이음, 이어갈 이유</p></div>
+<h2 class="ttl blurin" style="--i:1">공동체의 고민을 한 장에 담았어요</h2>
+<div class="uline"></div>
+</div>
+<div class="two" style="gap:56px;">
+<div class="pams fadein" style="--i:0">
+<img class="pam2" src="assets/8c0de8b94fda.webp" alt="팜플렛 안쪽: 공동체 소개, 유치원과 초등학교 차이 이해표, 지원 기관, 수업나눔 핵심 사례">
+<img class="pam1" src="assets/bb951b805898.webp" alt="팜플렛 바깥쪽: 유초이음 실천 체크리스트, 가정과 함께 이어가는 유초이음, 표지">
+</div>
+<div style="width:848px; display:flex; flex-direction:column; padding-top:12px;">
+<div class="ck rise" style="--i:1"><div class="ck-c"><x-icon name="Check" class="ck-i"></x-icon></div><div class="ck-b"><h3>유치원–초등학교 차이 이해표</h3><p class="t">교육과정·하루 일과·학습 환경·기본 생활·또래 관계</p></div></div>
+<div class="ck rise" style="--i:2"><div class="ck-c"><x-icon name="Check" class="ck-i"></x-icon></div><div class="ck-b"><h3>유초이음 실천 체크리스트</h3><p class="t">입학 전 적응 · 입학 초기 자조기술 · 함께 쓰는 체크리스트</p></div></div>
+<div class="ck rise" style="--i:3"><div class="ck-c"><x-icon name="Check" class="ck-i"></x-icon></div><div class="ck-b"><h3>가정과 함께 이어가는 유초이음</h3><p class="t">가정에서 함께할 수 있는 세 가지</p></div></div>
+<div class="ck rise" style="--i:4"><div class="ck-c"><x-icon name="Check" class="ck-i"></x-icon></div><div class="ck-b"><h3>도움받을 수 있는 지원 기관</h3><p class="t">특수교육지원센터 · 특수교육원 · 보조기기센터</p></div></div>
+<p class="note rise" style="--i:6; font-size:26px; margin-top:8px;">체크리스트는 평가 도구가 아니라,<br>필요한 지원을 미리 파악하고 연결하기 위한 자료예요.</p>
+</div>
+</div>
+<aside>그 첫걸음으로, 저희가 나눈 고민과 해결 방법을 리플릿 한 장에 담았습니다. 유치원과 초등학교의 차이를 다섯 영역으로 비교한 이해표, 입학 전 적응과 입학 초기 자조기술을 살피는 실천 체크리스트, 가정에서 함께할 수 있는 방법, 그리고 도움받을 수 있는 지원 기관을 정리했습니다. 체크리스트는 아이를 평가하는 도구가 아니라, 필요한 선생님과 학부모님께서 편하게 활용하실 수 있는 필요한 지원을 미리 파악하고 연결하기 위한 자료로 만들었습니다.</aside>
+</section>
+<section id="closing" class="cover" data-transition="fade" style="justify-content:flex-start; padding-top:130px;">
+<img class="bg bgzoom" src="assets/0ef1fc963664.webp" alt="유치원과 초등학교 사이 무지개 다리를 아이들이 함께 건너는 그림">
+<div class="fadeL"></div>
+<div class="cover-txt" style="width:820px;">
+<p class="ct-small rise" style="--i:0;font-family:'GangwonEduModuBold','Trebuchet MS',sans-serif;font-size:48px;color:#2D6FB0;translate:0 36px">함께 잇는 배움, 이어지는 성장</p>
+<h1 class="thanks blurin" style="--i:1;font-size:140px;translate:0 55px">감사합니다</h1>
+<p class="cover-sub rise" style="--i:2;color:#4B3628;translate:0 31px">궁금한 점을 편하게 나눠 주세요.</p>
+</div>
+<aside>함께 잇는 배움이 이어지는 성장이 되도록, 특수 유초이음을 계속 이어가겠습니다. 들어 주셔서 감사합니다. 궁금한 점이 있으시면 편하게 질문해 주세요.</aside>
+</section>
+</div>
+<div id="pv" hidden>
+ <header id="pvbar">
+  <div class="pv-clock"><b id="pvtime">0:00</b><span id="pvstate">타이머 멈춤 · T로 시작</span></div>
+  <div class="pv-where"><b id="pvnum">1 / 21</b><span id="pvstep"></span><span id="pvsync"></span></div>
+  <div class="pv-btns"><button id="pvprev">◀ 이전</button><button id="pvnext">다음 ▶</button><button id="pvtimer">타이머</button><button id="pvreset">↺</button><button id="pvsm">가−</button><button id="pvlg">가+</button><button id="pvopen">청중 화면 열기</button></div>
+ </header>
+ <div id="pvbody">
+  <div id="pvleft"><div class="pvlab">지금 화면</div><div class="pvbox" id="pvcur"></div><div class="pvlab">다음 화면</div><div class="pvbox small" id="pvnxt"></div></div>
+  <div id="pvright"><div class="pvlab">대본 <span>노란 부분이 지금 말할 차례예요</span></div><div id="pvscript"></div></div>
+ </div>
+</div>
+<div id="rmb"><button id="rmprev">◀ 이전</button><button id="rmnext">다음 ▶</button></div>
+<div id="pick" hidden><div class="pk"><b>이 화면을 어떻게 쓸까요?</b><button id="pickR">📱 리모컨 + 대본</button><small>노트북에 띄운 발표 화면을 이 휴대폰으로 넘겨요</small><button id="pickA" class="sub">슬라이드 그냥 보기</button></div></div>
+<div id="hud"></div>
+<div id="nav"><button id="navp" aria-label="이전">◀</button><button id="navn" aria-label="다음">▶</button></div>
+<div id="help">→ / 스페이스 / 탭: 다음 · ← / 왼쪽 탭·밀기: 이전 · P: 발표자 화면 · F: 전체 화면 · 휴대폰에서 같은 주소를 열면 리모컨으로 쓸 수 있어요</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<script>{
+const S=[...document.querySelectorAll('#stage>section')];
+const N=S.length;
+const CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const fixIcons=root=>root.querySelectorAll('x-icon').forEach(e=>{if((e.getAttribute('name')||'').toLowerCase()==='check')e.innerHTML=CHECK});
+fixIcons(document);
+function groups(s){const fs=[...s.querySelectorAll('.fragment')].map((f,k)=>({f,k,ix:f.dataset.fragmentIndex!=null?+f.dataset.fragmentIndex:1e6+k})).sort((a,b)=>a.ix-b.ix||a.k-b.k);const g=[];let last=null;for(const x of fs){if(x.ix<1e6&&last&&last.ix===x.ix)last.els.push(x.f);else{last={ix:x.ix,els:[x.f]};g.push(last)}}return g.map(x=>x.els)}
+const G=S.map(groups);
+let isP=/presenter/.test(location.search+location.hash);let isR=false;
+let i=0,g=0;
+function setFrags(sec,gr,n){gr.forEach((els,k)=>els.forEach(e=>{e.classList.toggle('visible',k<n);e.classList.toggle('current-fragment',k===n-1)}))}
+/* 청중 화면 */
+function fit(){const st=document.getElementById('stage');const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`translate(${-960*k}px,${-540*k}px) scale(${k})`}
+function showStage(ni,ng,anim){const changed=ni!==i;S.forEach((s,k)=>{if(k!==ni)s.classList.remove('on','enter')});const s=S[ni];
+ if(changed||anim){s.classList.remove('on','enter');void s.offsetWidth;s.classList.add('on','enter')}else s.classList.add('on');
+ setFrags(s,G[ni],ng)}
+/* 발표자 화면 */
+function cloneInto(box,si,ng){box.innerHTML='';if(si>=N){box.innerHTML='<div style="display:grid;place-items:center;height:100%;color:#8a7a66;font-size:20px">마지막 화면이에요</div>';return}
+ const wrap=document.createElement('div');wrap.className='pvscale';const c=S[si].cloneNode(true);c.removeAttribute('id');c.classList.remove('enter');
+ c.querySelectorAll('*').forEach(e=>e.style.animation='none');c.style.animation='none';
+ setFrags(c,groups(c),ng);wrap.appendChild(c);box.appendChild(wrap);scaleBox(box)}
+function scaleBox(box){const w=box.querySelector('.pvscale');if(w)w.style.transform=`scale(${box.clientWidth/1920})`}
+function segs(si){const a=S[si].querySelector('aside');const t=a?a.textContent.trim():'';return t.split(/\s*\(클릭\)\s*/)}
+function renderPV(){document.getElementById('pvnum').textContent=(i+1)+' / '+N;
+ const tot=G[i].length;document.getElementById('pvstep').textContent=tot?`클릭 ${g} / ${tot}`:'클릭 없음';
+ cloneInto(document.getElementById('pvcur'),i,g);
+ if(g<tot)cloneInto(document.getElementById('pvnxt'),i,g+1);else cloneInto(document.getElementById('pvnxt'),i+1,0);
+ const sc=document.getElementById('pvscript');sc.innerHTML='';
+ segs(i).forEach((t,k)=>{const p=document.createElement('p');if(k)p.innerHTML='<span class="ck">▶ 클릭</span>';p.append(document.createTextNode(t));p.className=k<g?'done':(k===g?'now':'');sc.appendChild(p)});
+ const now=sc.querySelector('.now');if(now)now.scrollIntoView({block:'center',behavior:'smooth'})}
+function apply(ni,ng,anim){ni=Math.max(0,Math.min(N-1,ni));ng=Math.max(0,Math.min(G[ni].length,ng));
+ if(isP){i=ni;g=ng;renderPV()}else{showStage(ni,ng,anim);i=ni;g=ng;
+  const h=document.getElementById('hud');h.textContent=(i+1)+' / '+N}
+ try{history.replaceState(null,'',location.pathname+location.search+'#'+(i+1)+'.'+g)}catch(e){}}
+/* 두 창 맞추기 */
+let bc=null;try{bc=new BroadcastChannel('yucho-deck')}catch(e){}
+let peer=null;try{if(window.opener&&!window.opener.closed)peer=window.opener}catch(e){}
+function send(msg){try{bc&&bc.postMessage(msg)}catch(e){}try{peer&&!peer.closed&&peer.postMessage(msg,'*')}catch(e){}}
+function onMsg(d){if(!d||typeof d!=='object')return;if(d.type==='go'&&Number.isInteger(d.i)&&Number.isInteger(d.g)){if(d.i!==i||d.g!==g)apply(d.i,d.g,d.i!==i)}else if(d.type==='hello')send({type:'go',i,g})}
+if(bc)bc.onmessage=e=>onMsg(e.data);
+addEventListener('message',e=>{if(e.source===peer||e.source===window.opener){peer=e.source;onMsg(e.data)}});
+function go(ni,ng){const anim=ni!==i;apply(ni,ng,anim);send({type:'go',i,g});dbSend()}
+/* 휴대폰 리모컨: 같은 계정으로 연 화면끼리 db로 맞추기 */
+const ME=Math.random().toString(36).slice(2);let KEY='';try{KEY=new URLSearchParams(location.search).get('k')||''}catch(e){}
+let ro=0,rdoc=null,busy=false,pend=null,first=true,started=false,lastD=null;
+function follow(d){if(!d||d.from===ME)return;if(Number.isInteger(d.i)&&Number.isInteger(d.g)&&(d.i!==i||d.g!==g)){apply(d.i,d.g,d.i!==i);send({type:'go',i,g})}}
+function setSync(t,ok){const e=document.getElementById('pvsync');if(e){e.textContent=t;e.className=ok?'ok':''}}
+function dbSend(){if(!rdoc||!started||ro||!KEY)return;pend={i,g,from:ME};if(!busy)flush()}
+async function flush(){busy=true;while(pend){const d=pend;pend=null;try{await rdoc.set(d)}catch(e){setSync('보기 전용',false);ro=1}}busy=false}
+function hudFlash(t){const h=document.getElementById('hud');if(!h||isP)return;h.textContent=t;h.style.opacity=1;setTimeout(()=>{h.style.opacity=0;h.textContent=(i+1)+' / '+N},2500)}
+(async()=>{try{if(!window.supabase){setSync('연결 안 됨',false);return}
+ const sb=window.supabase.createClient('https://jwmemlnyvveysshmazln.supabase.co','sb_publishable_rczFt1W8xrwg6AOSrtoVaQ_rIKlbn1W');
+ rdoc={set:async d=>{const r=await sb.rpc('yucho_set',{p_key:KEY,p_i:d.i,p_g:d.g,p_src:ME});if(r.error||r.data!==true)throw new Error('no')}};
+ const onD=(d,isFirst)=>{setSync(KEY?'📱 연결됨':'📺 따라가는 중',true);lastD=d?{i:d.i,g:d.g,from:d.src}:null;if(!started)return;const wasFirst=first;first=false;
+  if(!lastD){if(wasFirst)dbSend();return}follow(lastD)};
+ sb.channel('yucho-deck').on('postgres_changes',{event:'UPDATE',schema:'public',table:'yucho_deck',filter:'id=eq.main'},pl=>onD(pl.new,false))
+  .subscribe(st=>{if(st==='SUBSCRIBED'){sb.from('yucho_deck').select('i,g,src').eq('id','main').maybeSingle().then(r=>{if(!r.error)onD(r.data,true)})}else if(st==='CHANNEL_ERROR'||st==='TIMED_OUT')setSync('연결 끊김',false)});
+ if(!isP&&KEY)hudFlash('📱 휴대폰 리모컨 준비됨')}catch(e){setSync('연결 안 됨',false)}})();
+function next(){if(g<G[i].length)go(i,g+1);else if(i<N-1)go(i+1,0)}
+function prev(){if(g>0)go(i,g-1);else if(i>0)go(i-1,G[i-1].length)}
+function openOther(){const url=location.pathname+(isP?(KEY?'?k='+encodeURIComponent(KEY):''):'?presenter'+(KEY?'&k='+encodeURIComponent(KEY):''))+'#'+(i+1)+'.'+g;const w=window.open(url,isP?'yucho-audience':'yucho-presenter','width=1280,height=800');if(w){peer=w}}
+/* 타이머 */
+let t0=null,acc=0,tm=null;const mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function tick(){const e=acc+(t0?(Date.now()-t0)/1000:0);const el=document.getElementById('pvtime');el.textContent=mm(e);el.style.color=e>1200?'#ff8a6a':e>1080?'#ffb347':'#f5c842';document.getElementById('pvstate').textContent=t0?'진행 중 · 목표 20분':'멈춤 · T로 시작'}
+function toggleT(){if(t0){acc+=(Date.now()-t0)/1000;t0=null;clearInterval(tm)}else{t0=Date.now();tm=setInterval(tick,500)}tick()}
+function resetT(){t0=null;acc=0;clearInterval(tm);tick()}
+let pfs=30;const setP=v=>{pfs=Math.max(18,Math.min(54,v));document.documentElement.style.setProperty('--pfs',pfs+'px');try{localStorage.setItem('yucho-pfs',pfs)}catch(e){}};
+try{const v=+localStorage.getItem('yucho-pfs');if(v)pfs=v}catch(e){}
+addEventListener('keydown',e=>{const k=e.key;if(!KEY&&!isR&&k!=='f'&&k!=='F')return;
+ if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(k)){e.preventDefault();next()}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(k)){e.preventDefault();prev()}
+ else if(k==='Home')go(0,0);else if(k==='End')go(N-1,G[N-1].length);
+ else if(k==='f'||k==='F'){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(err){}}
+ else if(k==='p'||k==='P')openOther();
+ else if(isP&&(k==='t'||k==='T'))toggleT();else if(isP&&(k==='r'||k==='R'))resetT();
+ else if(isP&&(k==='+'||k==='='))setP(pfs+2);else if(isP&&k==='-')setP(pfs-2)});
+let ph=NaN,pg=0;try{const m=location.hash.match(/(\d+)(?:\.(\d+))?/);if(m){ph=+m[1]-1;pg=+(m[2]||0)}}catch(e){}
+function startP(){isP=true;document.body.classList.add('presenter');document.getElementById('pv').hidden=false;document.title='발표자 화면 · '+document.title;
+const b=id=>document.getElementById(id);b('pvprev').onclick=prev;b('pvnext').onclick=next;b('pvtimer').onclick=toggleT;b('pvreset').onclick=resetT;b('pvsm').onclick=()=>setP(pfs-2);b('pvlg').onclick=()=>setP(pfs+2);b('pvopen').onclick=openOther;b('rmprev').onclick=prev;b('rmnext').onclick=next;
+ new ResizeObserver(()=>{scaleBox(b('pvcur'));scaleBox(b('pvnxt'))}).observe(b('pvleft'));
+ try{if(isR&&!localStorage.getItem('yucho-pfs'))pfs=24}catch(e){pfs=24}setP(pfs);tick();apply(isNaN(ph)?0:ph,pg,false);started=true;if(!isR)send({type:'hello'});if(rdoc){first=false;lastD?follow(lastD):dbSend()}}
+function startA(){let sx=0,sy=0,st=0;if(!KEY){document.body.classList.add('viewonly');document.getElementById('help').textContent='발표자가 넘기는 대로 함께 넘어가요 · F: 전체 화면';addEventListener('resize',fit);fit();i=-1;apply(isNaN(ph)?0:ph,pg,true);started=true;if(rdoc){first=false;if(lastD)follow(lastD)}setTimeout(()=>{document.getElementById('help').style.opacity=0},3000);return}
+ addEventListener('pointerdown',e=>{sx=e.clientX;sy=e.clientY;st=Date.now()},{passive:true});
+ addEventListener('pointerup',e=>{if(e.target.closest&&e.target.closest('#nav'))return;const dx=e.clientX-sx,dy=e.clientY-sy;
+  if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)){dx<0?next():prev();return}
+  if(Math.abs(dx)<12&&Math.abs(dy)<12&&Date.now()-st<600){(e.clientX<innerWidth*0.25)?prev():next()}});
+ document.getElementById('navp').onclick=e=>{e.stopPropagation();prev()};document.getElementById('navn').onclick=e=>{e.stopPropagation();next()};addEventListener('contextmenu',e=>{e.preventDefault();prev()});
+ addEventListener('resize',fit);fit();i=-1;apply(isNaN(ph)?0:ph,pg,true);send({type:'hello'});started=true;if(rdoc){first=false;lastD?follow(lastD):dbSend()}
+ setTimeout(()=>{document.getElementById('help').style.opacity=0},5000);
+ let t;addEventListener('mousemove',()=>{const hd=document.getElementById('hud');hd.style.opacity=1;clearTimeout(t);t=setTimeout(()=>hd.style.opacity=0,2000)})}
+const phone=matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<820;
+if(isP)startP();
+else if(phone){const k=document.getElementById('pick');k.hidden=false;
+ document.getElementById('pickR').onclick=()=>{k.hidden=true;isR=true;document.body.classList.add('remote');startP()};
+ document.getElementById('pickA').onclick=()=>{k.hidden=true;startA()}}
+else startA();
+}</script>
+</body></html>
