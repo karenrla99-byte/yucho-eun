@@ -782,7 +782,6 @@ body.viewonly,body.viewonly *{cursor:default}body.viewonly #nav{display:none}
 <div id="hud"></div>
 <div id="nav"><button id="navp" aria-label="이전">◀</button><button id="navn" aria-label="다음">▶</button></div>
 <div id="help">→ / 스페이스 / 탭: 다음 · ← / 왼쪽 탭·밀기: 이전 · P: 발표자 화면 · F: 전체 화면 · 휴대폰에서 같은 주소를 열면 리모컨으로 쓸 수 있어요</div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
 <script>{
 const S=[...document.querySelectorAll('#stage>section')];
 const N=S.length;
@@ -833,7 +832,9 @@ function setSync(t,ok){const e=document.getElementById('pvsync');if(e){e.textCon
 function dbSend(){if(!rdoc||!started||ro||!KEY)return;pend={i,g,from:ME};if(!busy)flush()}
 async function flush(){busy=true;while(pend){const d=pend;pend=null;try{await rdoc.set(d)}catch(e){setSync('보기 전용',false);ro=1}}busy=false}
 function hudFlash(t){const h=document.getElementById('hud');if(!h||isP)return;h.textContent=t;h.style.opacity=1;setTimeout(()=>{h.style.opacity=0;h.textContent=(i+1)+' / '+N},2500)}
-(async()=>{try{if(!window.supabase){setSync('연결 안 됨',false);return}
+(async()=>{try{
+ if(!window.supabase){await new Promise(res=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js';s.async=true;s.onload=res;s.onerror=res;setTimeout(res,15000);document.head.appendChild(s)})}
+ if(!window.supabase){setSync('연결 안 됨',false);hudFlash('⚠ 함께 넘기기 연결 안 됨 (인터넷 확인)');return}
  const sb=window.supabase.createClient('https://jwmemlnyvveysshmazln.supabase.co','sb_publishable_rczFt1W8xrwg6AOSrtoVaQ_rIKlbn1W');
  rdoc={set:async d=>{const r=await sb.rpc('yucho_set',{p_key:KEY,p_i:d.i,p_g:d.g,p_src:ME});if(r.error||r.data!==true)throw new Error('no')}};
  const onD=(d,isFirst)=>{setSync(KEY?'📱 연결됨':'📺 따라가는 중',true);lastD=d?{i:d.i,g:d.g,from:d.src}:null;if(!started)return;const wasFirst=first;first=false;
